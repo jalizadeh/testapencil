@@ -2,6 +2,8 @@
 
 [Open Pencil Lab](https://jalizadeh.github.io/testapencil/)
 
+![](/doc/page.png)
+
 ## The idea
 
 How would you tell if a pencil is any good? You might check whether it writes, whether it still works after a drop, or how short it can get before it's hard to hold. Those are the same kinds of questions you'd ask about software: Does it do its job? What happens at the limit? How does it handle surprises?
