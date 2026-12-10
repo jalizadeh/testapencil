@@ -1,10 +1,14 @@
-.pencil-lab {
+.pencil-lab,
+.lab-welcome {
   --display: "Fraunces", Georgia, serif;
   --mono: "DM Mono", Consolas, monospace;
+  --deep-purple: #3b2b5b;
+}
+
+.pencil-lab {
   --line: #e5dfe7;
   --specimen-line: #d9d0eb;
   --specimen-bg: #eeebf8;
-  --deep-purple: #3b2b5b;
   height: 100vh;
   height: 100dvh;
   min-height: min-content;
@@ -100,6 +104,54 @@
 }
 .lab-review:hover {
   background: var(--deep-purple);
+}
+.lab-info {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--primary);
+}
+.lab-info:hover {
+  background: var(--accent);
+}
+.lab-welcome {
+  width: min(32rem, calc(100% - 2rem));
+  max-height: calc(100dvh - 2rem);
+  overflow-y: auto;
+  gap: 14px;
+  padding: clamp(20px, 5vw, 32px);
+  border-radius: 18px;
+  background: var(--card);
+}
+.lab-welcome-label {
+  color: var(--primary);
+  font: 500 11px/1.5 var(--mono);
+  letter-spacing: 0.095em;
+  text-transform: uppercase;
+}
+.lab-welcome-title {
+  font: 600 clamp(1.85rem, 6.5vw, 2.75rem)/1.08 var(--display);
+  letter-spacing: -0.045em;
+}
+.lab-welcome-copy {
+  font-size: 14px;
+  line-height: 1.55;
+}
+.lab-welcome-example {
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: var(--accent);
+  color: var(--deep-purple);
+}
+.lab-welcome .lab-primary {
+  justify-self: end;
+  min-height: 40px;
 }
 
 .lab-intro {

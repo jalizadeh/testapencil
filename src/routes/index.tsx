@@ -11,6 +11,7 @@ import {
   X,
 } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
+import { LabWelcome } from "@/components/lab-welcome";
 import { PencilStage } from "@/components/pencil-stage";
 import {
   categories,
@@ -146,6 +147,7 @@ function Index() {
                 </>
               )}
             </button>
+            <LabWelcome />
           </div>
         </div>
       </header>
@@ -366,7 +368,7 @@ function Index() {
             <strong></strong>
           </span>
         </span>
-        <span className="lab-footer-mark">Javad Alizadeh</span>
+        <a className="lab-footer-mark" href="https://github.com/jalizadeh">Javad Alizadeh</a>
       </footer>
     </div>
   );

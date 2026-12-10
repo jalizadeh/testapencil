@@ -1,5 +1,6 @@
 import { fireEvent, render, screen, within } from "@testing-library/react";
-import { describe, expect, it } from "vitest";
+import { beforeEach, describe, expect, it } from "vitest";
+import { WELCOME_DISMISSED_KEY } from "@/components/lab-welcome";
 import { categories } from "@/lib/pencil-tests";
 import { Route } from "@/routes/index";
 
@@ -27,6 +28,8 @@ function answerCell(table: ReturnType<typeof openSummary>, question: string) {
 }
 
 describe("Lab summary", () => {
+  beforeEach(() => window.localStorage.setItem(WELCOME_DISMISSED_KEY, "1"));
+
   it("opens before any tests are complete and lists every check in order", () => {
     render(<Lab />);
 
