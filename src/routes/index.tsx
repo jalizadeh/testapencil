@@ -211,7 +211,7 @@ function Index() {
                         onClick={() => goToTest(index)}
                       >
                         <span aria-hidden="true">{number(index + 1)}</span>
-                        {item.title}
+                        {item.title + " [" + item.principle + "]"}
                         <ArrowRight size={14} aria-hidden="true" />
                       </button>
                     </th>
